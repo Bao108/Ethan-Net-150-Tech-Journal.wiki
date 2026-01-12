@@ -1,1 +1,8 @@
-Ethan's Networking Tech Journal
+# Ethan's Tech Journal
+## Course Journal
+
+* [[NET-150-01]]
+
+***
+
+# Topics
