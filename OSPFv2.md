@@ -25,6 +25,8 @@ ex2. Subnet mask /17 wildcard would be 0.0.127.255, and this is because x.x.0.0 
 
 `show ip route ospf` in enable mode, this will display all the OSPF routes in the table and also the second number after the `/` in the square brackets indicates the **_OSPF cost_**
 
+`show ip ospf <process ID number>` in enable mode, this shows the RID (Router ID), interfaces, and the number of LSAs.
+
 -------------------------------------------------------------------------------------------------
 ## Cost
 
