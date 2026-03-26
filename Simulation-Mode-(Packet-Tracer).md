@@ -1,7 +1,7 @@
 # Router configurations
 ## Saving configs
 
-`**NVRAM**` command can be found in `config` -> `Global` -> `Settings` in router settings
+`**NVRAM**` option can be found in `config` -> `Global` -> `Settings` in router settings or use `copy run start` command in terminal
 
 `**WR**` is used in the terminal in enable mode (#)
 
