@@ -89,7 +89,7 @@ Step 3. `name` [name assigned to VLAN number] or `show vlan id` [num]
 
 ---------------------------------------------------------------------------------------
 
-## Assigning ports to VLANs (Access Port Configuration)
+## Assigning ports to VLANs (Access Port Config)
 
 Step 1. `conf t`
 
