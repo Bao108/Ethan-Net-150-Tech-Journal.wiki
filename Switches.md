@@ -104,5 +104,13 @@ Step 5. `end`
 Step 6. `show vlan brief` 
 
 -------------------------------
+## Trunk ports
 
+Step 1. `conf t`
+
+Step 2. `int fa`[port number]
+
+Step 3. `switchport mode trunk`
+
+Step 4. `switchport trunk allowed vlan` [num, num, num]
 
