@@ -108,7 +108,7 @@ Step 6. `show vlan brief`
 
 Step 1. `conf t`
 
-Step 2. `int fa`[port number]
+Step 2. `int gi`[port number]
 
 Step 3. `switchport mode trunk`
 
