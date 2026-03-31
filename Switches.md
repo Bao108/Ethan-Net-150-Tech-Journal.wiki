@@ -104,13 +104,30 @@ Step 5. `end`
 Step 6. `show vlan brief` 
 
 -------------------------------
-## Trunk ports
+## Trunk porting
 
 Step 1. `conf t`
 
-Step 2. `int gi`[port number]
+Step 2. `int gi`[port number] 
 
 Step 3. `switchport mode trunk`
 
-Step 4. `switchport trunk allowed vlan` [num, num, num]
+Step 4. `switchport trunk allowed vlan` [num, num, num, etc]
+
+---------------------------------------------------------------
+
+### Interface range (connecting multiple trunk ports)
+
+Step 1. `conf t`
+
+Step 2. `interface range gi`[port number] - [number it goes up to]
+
+__ex.__ int range gi0/1 - 2
+
+
+
+Step 3. `switchport mode trunk`
+
+
+Step 4. `switchport trunk allowed vlan`[num,num,etc]
 
