@@ -93,7 +93,7 @@ Step 3. `name` [name assigned to VLAN number] or `show vlan id` [num]
 
 Step 1. `conf t`
 
-Step 2. `int fa`[port number]
+Step 2. `int fa`[port number] **OR** `int range fa`[port number], [port number], [port number] **OR** `int range fa` [port number] - [port number]
 
 Step 3. `switchport mode access`
 
